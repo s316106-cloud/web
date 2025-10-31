@@ -1,0 +1,135 @@
+<!--
+Instructions:
+1. Create a new GitHub repository (public or private).
+2. Add this file as `index.html` in the repository root.
+3. Commit and push to the `main` branch.
+4. On GitHub, go to Settings → Pages, choose branch `main` and folder `/ (root)`, then Save.
+   The site will be available at https://<your-username>.github.io/<repo-name>/ within a minute or two.
+
+You can customize the text, colors, and images below. This is a single-file, responsive static site.
+-->
+
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>我的 GitHub 網頁</title>
+  <meta name="description" content="一個簡單的 GitHub Pages 範例網站" />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#7c3aed;--muted:#94a3b8;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans TC', 'Helvetica Neue', Arial; background:linear-gradient(180deg,#071026 0%, #071633 60%); color:#e6eef8; -webkit-font-smoothing:antialiased}
+    .container{max-width:1000px;margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:14px;box-shadow:0 6px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:center;margin-top:28px}
+    .hero h1{font-size:28px;margin:0 0 12px}
+    .hero p{margin:0;color:var(--muted);line-height:1.6}
+    .buttons{margin-top:18px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#06b6d4);color:#041224}
+    .btn-outline{border:1px solid rgba(255,255,255,0.06);color:var(--muted);background:transparent;margin-left:10px}
+    .profile{display:flex;flex-direction:column;align-items:center;text-align:center;padding:20px}
+    .avatar{width:120px;height:120px;border-radius:16px;background:var(--glass);display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .item{padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.02)}
+    footer{margin-top:28px;color:var(--muted);text-align:center;font-size:14px}
+    @media (max-width:820px){.hero{grid-template-columns:1fr;}.grid{grid-template-columns:repeat(2,1fr)}.profile{margin-top:14px}}
+    @media (max-width:520px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">GH</div>
+        <div>
+          <div style="font-weight:700">我的 GitHub 網頁</div>
+          <div style="font-size:12px;color:var(--muted)">快速上線的個人或作品展示頁</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">首頁</a>
+        <a href="#projects">作品</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <section class="hero">
+        <div>
+          <h1>嗨，我是 <span id="name">你的名字</span> 👋</h1>
+          <p>這是一個簡潔的 GitHub Pages 範例網頁。可以用來放履歷、作品連結、或作為學生作品集。直接把這個 `index.html` 放到你的 GitHub repository，開啟 Pages 就能上線。</p>
+          <div class="buttons">
+            <a class="btn btn-primary" href="#projects">查看作品</a>
+            <a class="btn btn-outline" href="#contact">聯絡我</a>
+          </div>
+
+          <div id="projects" style="margin-top:18px">
+            <h3 style="margin:14px 0">最新作品</h3>
+            <div class="grid">
+              <div class="item">
+                <strong>專案 A</strong>
+                <div style="color:var(--muted);margin-top:6px">簡短描述或連結。</div>
+              </div>
+              <div class="item">
+                <strong>專案 B</strong>
+                <div style="color:var(--muted);margin-top:6px">簡短描述或連結。</div>
+              </div>
+              <div class="item">
+                <strong>專案 C</strong>
+                <div style="color:var(--muted);margin-top:6px">簡短描述或連結。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile">
+          <div class="avatar" id="avatar">你</div>
+          <div style="margin-top:12px;font-weight:700">你的名字</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:6px">學生 • 開發者 • 設計愛好者</div>
+          <div style="margin-top:12px;width:100%">
+            <div style="display:flex;gap:8px;justify-content:center">
+              <a class="btn btn-outline" href="https://github.com/" target="_blank">GitHub</a>
+              <a class="btn btn-outline" href="#contact">Email</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="contact" style="margin-top:22px">
+        <h3>聯絡方式</h3>
+        <p style="color:var(--muted)">把下面改成你的 email 或連結：</p>
+        <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap">
+          <div style="padding:10px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.02)">
+            📧 name@example.com
+          </div>
+          <div style="padding:10px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.02)">
+            🔗 https://github.com/你的帳號
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        © <span id="year"></span> 由你建立 — 使用 GitHub Pages 快速部署
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // 小互動：自動填入年份
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // 如果你想改名字或頭像，直接在 HTML 裡替換下面的文字或把 avatar 換成圖片
+    // 範例：document.getElementById('name').textContent = '林林林';
+
+    // 自動填範例名字（可刪）
+    document.getElementById('name').textContent = '你的名字';
+  </script>
+</body>
+</html>
